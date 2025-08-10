@@ -1,9 +1,10 @@
 console.log('Task-2');
 function makeArray(firstArray, secondArray, maxLength) {
   let arr = firstArray.concat(secondArray);
-  if (arr.length >= maxLength) {
+  if (arr.length > maxLength) {
     return arr.slice(0, maxLength);
   }
+  return arr;
 }
 console.log(makeArray(['Mango', 'Poly'], ['Ajax', 'Chelsea'], 3)); // ["Mango", "Poly", "Ajax"]
 console.log(makeArray(['Mango', 'Poly', 'Houston'], ['Ajax', 'Chelsea'], 4)); // ["Mango", "Poly", "Houston", "Ajax"]
